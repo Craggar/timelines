@@ -1,5 +1,8 @@
 # Timelines
 
+## 1.0.7 (2026-12-02)
+- Version bump for gem dependency updates.
+
 ## 1.0.6 (2026-11-13)
 - Version bump for gem dependency updates.
 
